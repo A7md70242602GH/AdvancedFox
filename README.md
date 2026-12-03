@@ -6,20 +6,21 @@ This project that's available on [GitHub](https://github.com/A7md70242602GH/Adva
 ![Icon](images/Icon.png)
 
 ## Overview
-**AdvancedFox** is a project that's free and open source and it provides some policies.json and user.js files for blocking ads, trackers, resisting fingerprint and cookies, disabling Mozilla telemetry, disabling AI features and improving browser's performance.
+**AdvancedFox** is a project that's free and open source and it provides some policies.json and user.js files for blocking ads, trackers, resisting fingerprint and cookies, improving performance, disabling Mozilla telemetry, disabling sponsored content and disabling AI features.
 
-## ⚔️ All policies and user.js types
+## ⚔️ All policies.json and user.js types
 Files/Levels | 📄 policies (Privacy & Security) | 📜 user.js (Privacy & Security)
 -|-|-
 **💪🏻 Strong** | ✅ _Sets SearXNG as the default search engine, and installs uBlock Origin and NoScript by default._ | ✅ _Blocks ads and trackers and resists fingerprinting by default._
 **🛡️ Medium** | ✅ _Sets SearXNG as the default search engine, and installs uBlock Origin by default._ | ✅ _Blocks ads and trackers and resists fingerprinting by default._
 **🗡️ Weak** | ✅ _Sets SearXNG as the default search engine by default._ | ✅ _Blocks ads and trackers by default._
 
-### ⚙️ Other policies and user.js types
+### ⚙️ Other policies.json and user.js types
 1. **Disable AI Features.**
 2. **Disable Mozilla Telemetry.**
-3. **Performance.**
-4. **Resisting Cookies**
+3. **Disable Sponsored Content.**
+4. **Performance.**
+5. **Resisting Cookies**
 
 ## ✨ Features
 - [x] **_Blocking ads by default._**
@@ -29,14 +30,14 @@ Files/Levels | 📄 policies (Privacy & Security) | 📜 user.js (Privacy & Secu
 - [x] **_Free and open source project._**
 - [x] **_Able to choose how much privacy protection you want._**
 - [x] **_Better performance._**
-- [ ] _Able to choose how much performance level you want._
-- [x] **_Setting SearXNG as the default search engine._**
+- [x] **_Setting SearXNG (PrivAU) as the default search engine._**
 - [x] **_Installing uBlock Origin by default._**
 - [x] **_Disabling Mozilla telemetry._**
 - [x] **_Disabling AI Features._**
 - [x] **_Resisting Cookies._**
+- [x] **_Disabling Sponsored Content._**
 
-**After installing the policies.json (Privacy & Security) and user.js (Privacy & Security) files with strong level, this is the result in one of the best websites for testing web tracking (click [here](https://gitlab.com/iahmed_7024-group/advancedfox/-/blob/main/Privacy%20&%20Security/Firefox%20ESR%20153/EFF-CYT_data.txt) to see detailed EFF data):**
+**After installing the policies.json (Privacy & Security) and user.js (Privacy & Security) files with strong level, this is the result in one of the best websites for testing web tracking (click [here](https://gitlab.com/iahmed_7024-group/advancedfox/-/blob/main/EFF-CYT_data.txt) to see detailed EFF data):**
 
 ![EFF Cover Your Tracks](images/EFF-CYT.png)
 
@@ -44,19 +45,13 @@ Note: You may not get this result, it's different between each device and each s
 
 ## 🚫 Fingerprinting Problems In Firefox ESR 153
 
-**There are 3 things that may prevent your browser fingerprint from being non-unique**:
+**There is one thing that may prevent your browser fingerprint from being non-unique**:
 
 | Objects | Reasons |
 |---------|---------|
 | **Fonts** (Linux only) | _A structural restriction in Linux support for_ `font-visibility`_._ |
-| **Touch Support** | _The option_ `privacy.resistFingerprinting` _sets Max touchpoints value to 5 on every device, and this value is uniquer than 0._ |
-| **User Agent** | _Firefox ESR 153 users is low for now, because most of Firefox ESR users is on Firefox ESR 140, and because the best browser in resesting fingerprint is on Firefox ESR 140, the browser that I'm talking about is_ **Tor Web Browser** _._ |
 
-**These things can't be resolved by a policies.json or user.js files, the resolve key is in Mozilla's hand (except user agent problem).**
-
-**Note:** You can fix two of the three problems with some modifications on your system, and some extentions on your browser, maybe there is upcoming guide to do these solutions.
-
-If these issues resolved, Firefox with the policies.json and user.js files will show you this result on Cover Your Tracks test: "**Your browser has a non-unique fingerprint.**".
+**Note:** You can fix fonts problem on Linux by restricting fonts for Firefox, to do this, follow this [wiki](https://gitlab.com/iahmed_7024-group/advancedfox/-/wikis/Restrict-Fonts).
 
 ## 📥 Installation
 
@@ -125,7 +120,7 @@ Go to `C:\Program Files\Mozilla Firefox\`, then go to `distribution` folder and 
 This project is licensed under [MIT License](https://mit-license.org/).
 
 ## ©️ Credits
-- **A7** ([GitLab](https://gitlab.com/iAhmed_7024) - [GitHub](https://github.com/A7md70242602GH))
+- **A7** (or iAhmed_7024) ([GitLab](https://gitlab.com/iAhmed_7024) - [GitHub](https://github.com/A7md70242602GH))
 - **SHIMORA** ([GitLab](https://gitlab.com/SHIMORA_6600X) - [GitHub](https://github.com/SHIMORA-6600X))
 
-Project Version: **1.0.4_4**.
+Project Version: **1.0.7**.
