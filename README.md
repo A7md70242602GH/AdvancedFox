@@ -1,5 +1,5 @@
 ## ⛔ Important Note!
-This project that's available on [GitHub](https://github.com/A7md70242602GH/AdvancedFox) is for improving the visibility, the main repository for downloading and using the policies.json and user.js files are available on [Codeberg](https://codeberg.org/iAhmed_7024-Group/AdvancedFox).
+This project that's available on [GitHub](https://github.com/A7md70242602GH/AdvancedFox) is for improving the visibility, the main repository for downloading and using the policies.json and user.js files are available on [Codeberg](https://codeberg.org/iAhmed_7024/AdvancedFox).
 
 # AdvancedFox
 
